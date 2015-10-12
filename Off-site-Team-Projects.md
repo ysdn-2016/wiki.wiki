@@ -1,3 +1,8 @@
+#### For Oct 21st:
+
+* Updates from all teams on progress
+* Site codename!
+
 #### For Oct 28th:
 
 Experience Team:
