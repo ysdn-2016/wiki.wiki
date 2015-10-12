@@ -1,8 +1,7 @@
 ### Yay Off-site!
 ===
 
-### Off-site Teams
-
+===
 #### Experience Team 
 *Project Lead:* Michelle Lee 
  
