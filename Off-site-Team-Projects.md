@@ -7,10 +7,13 @@ Experience Team:
 * YSDN 2016 Dev brand
 
 Frontend Design / UI Team:
-* Sketches
+* Sketches (in whatever form--paper, prototype etc)
   * Home
   * Student Index
   * Gallery
+* Investigate usage of video
+  * Find examples
+  * Sketches of how we can implement
 
 Frontend Development Team:
 * Investigate Frontend Tech (communicate w backend team)
