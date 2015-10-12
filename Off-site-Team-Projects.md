@@ -2,12 +2,19 @@
 
 Experience Team:
 * Evaluate other year's sites
-* 
+* Microsite exploration & Sketches
+  * Colophon Site
+* YSDN 2016 Dev brand
 
 Frontend Design / UI Team:
+* Sketches
+  * Home
+  * Student Index
+  * Gallery
 
 Frontend Development Team:
-
+* Investigate Frontend Tech (communicate w backend team)
+* ASAP standalone landing page for ysdn2016.com
 
 Backend & API Development Team:
 * Investigate Backend Tech (CMS)
