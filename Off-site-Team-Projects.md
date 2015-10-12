@@ -1,3 +1,9 @@
+#### For Oct 14th:
+
+* Teams should be creating their own tasks
+  * Sort with labels
+  * Assign with who owns the task
+
 #### For Oct 21st:
 
 * Updates from all teams on progress
