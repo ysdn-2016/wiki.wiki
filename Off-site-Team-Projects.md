@@ -3,6 +3,7 @@
 * Teams should be creating their own tasks
   * Sort with labels
   * Assign with who owns the task
+* Need 1 more for frontend team, 1 more for backend team
 
 #### For Oct 21st:
 
