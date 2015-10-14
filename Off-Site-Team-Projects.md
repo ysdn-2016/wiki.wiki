@@ -3,6 +3,7 @@
 Meeting Agenda:
 
 - [ ] Make sure everyone knows each other, how to contact each other
+- [ ] Get everyone on the calendar
 - [ ] Introduce teams, clarification, answer any questions
 - [ ] Go through brainstorming list briefly, add/eliminate, discuss what people want to work on most
 - [ ] Introduce projects, tasks, making and using GH issues
