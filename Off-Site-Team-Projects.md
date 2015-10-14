@@ -2,8 +2,8 @@
 
 Meeting Agenda:
 
-[ ] Make sure everyone knows each other, how to contact each other
-[ ] Introduce teams, clarification, answer any questions
+- [ ] Make sure everyone knows each other, how to contact each other
+- [ ] Introduce teams, clarification, answer any questions
 
 * Teams should be creating their own tasks
   * Sort with labels
@@ -12,9 +12,9 @@ Meeting Agenda:
 
 #### For Oct 21st:
 
-[ ] Updates from all teams on progress
-[ ] Site codename!
-[ ] Alternate time for 28th meeting?
+- [ ] Updates from all teams on progress
+- [ ] Site codename!
+- [ ] Alternate time for 28th meeting?
 
 #### For Oct 28th:
 
