@@ -4,26 +4,20 @@ Meeting Agenda:
 
 - [ ] Make sure everyone knows each other, how to contact each other
 - [ ] Introduce teams, clarification, answer any questions
+- [ ] Go through brainstorming list briefly, add/eliminate, discuss what people want to work on most
+- [ ] Introduce projects, tasks, making and using GH issues
+- [ ] Discuss milestones
+- [ ] Wrap-up, questions
 
 * Teams should be creating their own tasks
   * Sort with labels
   * Assign with who owns the task
-* Need 1 more for frontend team, 1 more for backend team
+* Ideally need 1 more for frontend team, 1 more for backend team
 
-#### For Oct 21st:
-
-- [ ] Updates from all teams on progress
-- [ ] Site codename!
-- [ ] Alternate time for 28th meeting?
-
-#### For Oct 28th:
-
-Tasks due: [Sprint 1](https://github.com/ysdn-2016/site/milestones/Sprint%201)
-
+*Projects:*
 Experience Team:
 * Evaluate other year's sites
 * Microsite exploration & Sketches
-  * Colophon Site
 * YSDN 2016 Dev brand
 
 Frontend Design / UI Team:
@@ -43,3 +37,13 @@ Backend & API Development Team:
 * Investigate Backend Tech (CMS)
 * Survey last year's code
 * Look into building API
+
+#### For Oct 21st:
+
+- [ ] Updates from all teams on progress
+- [ ] Site codename!
+- [ ] Alternate time for 28th meeting?
+
+#### For Oct 28th:
+
+Tasks due: [Sprint 1](https://github.com/ysdn-2016/site/milestones/Sprint%201)
