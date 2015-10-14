@@ -13,6 +13,8 @@
 
 #### For Oct 28th:
 
+Tasks due: [Sprint 1](https://github.com/ysdn-2016/site/milestones/Sprint%201)
+
 Experience Team:
 * Evaluate other year's sites
 * Microsite exploration & Sketches
