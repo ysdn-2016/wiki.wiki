@@ -1,0 +1,20 @@
+## Projects
+### 1. Wayfinding System & Interface
+Experiential team is fairly certain that the display of student work will be done differently this year (by category, rather than by individual). An interface design is necessary to help find work of individuals. (Most likely, ipads or desktop)
+
+Brainstorms from meeting 1:
+* Mobile website that lets people find specific students
+* mobile map with location tracking? 
+* Offline map access
+* Projection of words above “booths”
+* Projection on floor / Flocking birds guiding people
+* Live-location tracking of all students
+
+### 2. Takeaways
+As discussed in meeting 1, the "How can we design the experience after the event?" We were most interested in contact information, though it is still pretty open. Needs some thinking due for same reasons as project 1. 
+
+Brainstorms from meeting 1:
+* Allowing follow-ups by giving contact
+* RFID/NFC contact info points
+* Generative art piece based on whose work you saw (industry, family)
+* “Receipt” with the contact information of people you liked (industry)
