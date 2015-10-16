@@ -1,4 +1,4 @@
-## Projects
+## Active Projects
 ### 1. Wayfinding System & Interface
 Experiential team is fairly certain that the display of student work will be done differently this year (by category, rather than by individual). An interface design is necessary to help find work of individuals. (Most likely, ipads or desktop). The first steps to this will be more visual interface and wireframe based. 
 
