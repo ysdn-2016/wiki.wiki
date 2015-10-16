@@ -1,4 +1,7 @@
 ## Active Projects
+
+* [Current timeline] (https://docs.google.com/document/d/1T7y3FcYEjjHNChrCgNdKLqWClJLQq6ijwM57RbxzYs0/edit?usp=sharing)
+
 ### 1. Wayfinding System & Interface
 **Team:** Shiela Rocillo
 
