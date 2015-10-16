@@ -1,6 +1,7 @@
-## Active Projects
+### Active Projects
+[Current Timeline] (https://docs.google.com/document/d/1T7y3FcYEjjHNChrCgNdKLqWClJLQq6ijwM57RbxzYs0/edit?usp=sharing)
 
-* [Current timeline] (https://docs.google.com/document/d/1T7y3FcYEjjHNChrCgNdKLqWClJLQq6ijwM57RbxzYs0/edit?usp=sharing)
+***
 
 ### 1. Wayfinding System & Interface
 **Team:** Shiela Rocillo
@@ -17,6 +18,8 @@ _! Nov30: present some sort of visual interface to class._
 * Projection on floor / Flocking birds guiding people
 * Live-location tracking of all students
 
+***
+
 ### 2. Takeaways
 **Team:**
 
@@ -27,3 +30,5 @@ As discussed in meeting 1, the "How can we design the experience after the event
 * RFID/NFC contact info points
 * Generative art piece based on whose work you saw (industry, family)
 * “Receipt” with the contact information of people you liked (industry)
+
+***
