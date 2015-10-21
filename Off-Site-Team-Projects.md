@@ -41,9 +41,14 @@ Backend & API Development Team:
 
 #### For Oct 21st:
 
+Meeting Agenda:
+- [ ] How are teams working out
 - [ ] Updates from all teams on progress
-- [ ] Site codename!
+- [ ] Any project for sprint 2
 - [ ] Alternate time for 28th meeting?
+
+* All tasks from sprint 1 should be closed out when we meet next week
+  * Closed tasks can still be accessed
 
 #### For Oct 28th:
 
