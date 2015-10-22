@@ -4,7 +4,7 @@
 ***
 
 ### 1. Wayfinding System & Interface
-**Team:** Shiela Rocillo
+**Team:** Shiela, Ryan 
 
 Experiential team is fairly certain that the display of student work will be done differently this year (by category, rather than by individual). An interface design is necessary to help find work of individuals. (Most likely, ipads or desktop). The first steps to this will be more visual interface and wireframe based. 
 
@@ -21,7 +21,7 @@ _! Nov30: present some sort of visual interface to class._
 ***
 
 ### 2. Takeaways
-**Team:**
+**Team:** Calvin, Nathan
 
 As discussed in meeting 1, the "How can we design the experience after the event?" We were most interested in contact information, though it is still pretty open. Needs some thinking due for same reasons as project 1. The first step to this will be figuring out technical possibilities. 
 
