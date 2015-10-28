@@ -23,7 +23,7 @@ _! Nov30: present some sort of visual interface to class._
 ***
 
 ### 2. Takeaways
-**Team:** Calvin, Nathan
+**Team:** Calvin, Nathan, Tiffany
 
 **Main Objective:** Find ways to create experience past the show and have a tactile memento. Might be a place to help with contact information of individuals as well.
 
