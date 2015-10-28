@@ -4,7 +4,7 @@
 ***
 
 ### 1. Wayfinding System & Interface
-**Team:** Shiela, Ryan 
+**Team:** Shiela, Ryan, Chloe
 
 **Main Objective:** Compromise for the loss of personal brand when we stray away from the "Science Fair" style show.
 
