@@ -1,3 +1,26 @@
+#### For Oct 28th:
+
+Tasks due: [Sprint 1](https://github.com/ysdn-2016/site/milestones/Sprint%201)
+
+Meeting Agenda:
+- [ ] Check Sprint 1 tasks
+- [ ] Sprint 1 presentations
+- [ ] Add tasks & assign for sprint 2
+- [ ] Team checkup and comments
+
+* Any tasks open from sprint 1 need a comment justifying why they need to be carried on to sprint 2. All other sprint 1 tasks should be closed.
+
+#### For Oct 21st:
+
+Meeting Agenda:
+- [ ] How are teams working out
+- [ ] Updates from all teams on progress
+- [ ] Any project for sprint 2
+- [ ] Alternate time for 28th meeting?
+
+* All tasks from sprint 1 should be closed out when we meet next week
+  * Closed tasks can still be accessed
+
 #### For Oct 14th:
 
 Meeting Agenda:
@@ -38,18 +61,3 @@ Backend & API Development Team:
 * Investigate Backend Tech (CMS)
 * Survey last year's code
 * Look into building API
-
-#### For Oct 21st:
-
-Meeting Agenda:
-- [ ] How are teams working out
-- [ ] Updates from all teams on progress
-- [ ] Any project for sprint 2
-- [ ] Alternate time for 28th meeting?
-
-* All tasks from sprint 1 should be closed out when we meet next week
-  * Closed tasks can still be accessed
-
-#### For Oct 28th:
-
-Tasks due: [Sprint 1](https://github.com/ysdn-2016/site/milestones/Sprint%201)
