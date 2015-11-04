@@ -6,9 +6,11 @@
 ### 1. Wayfinding System & Interface
 **Team:** Shiela, Ryan, Chloe
 
-**Main Objective:** Compromise for the loss of personal brand when we stray away from the "Science Fair" style show.
+**Main Objective:** UPDATED: Modular approach means that people's pieces will all be in one place, but there will be different sections ("themed" rooms) within the grad show. How do people find a specific students' work but also know what the overlaying categories are? 
 
-Experiential team is fairly certain that the display of student work will be done differently this year (by category, rather than by individual). An interface design is necessary to help find work of individuals. (Most likely, ipads or desktop). The first steps to this will be more visual interface and wireframe based. 
+New notes:
+- many ipads may have to be designated to students in order to present digital work individually (unless we come up with solution - might get access to a touch screen table)
+- projectors become the most opened platform (least occupied by other things)
 
 _! Nov30: present some sort of visual interface to class._
 
