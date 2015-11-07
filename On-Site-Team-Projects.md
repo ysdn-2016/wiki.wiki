@@ -3,7 +3,7 @@
 
 ***
 
-### 1. Wayfinding System & Interface
+### 1. Wayfinding > WHATfinding 
 **Team:** Shiela, Ryan, Chloe
 
 **Main Objective:** UPDATED: Modular approach means that people's pieces will all be in one place, but there will be different sections ("themed" rooms) within the grad show. How do people find a specific students' work but also know what the overlaying categories are? 
@@ -24,10 +24,14 @@ _! Nov30: present some sort of visual interface to class._
 
 ***
 
-### 2. Takeaways
+### 2. Lounge Art
 **Team:** Calvin, Nathan, Tiffany
 
-**Main Objective:** Find ways to create experience past the show and have a tactile memento. Might be a place to help with contact information of individuals as well.
+**Main Objective:** Visualizing the event at the show in a personal way. (Insp: wind map)
+
+***
+
+### Other: Takeaways
 
 As discussed in meeting 1, the "How can we design the experience after the event?" We were most interested in contact information, though it is still pretty open. Needs some thinking due for same reasons as project 1. The first step to this will be figuring out technical possibilities. 
 
@@ -36,5 +40,3 @@ As discussed in meeting 1, the "How can we design the experience after the event
 * RFID/NFC contact info points
 * Generative art piece based on whose work you saw (industry, family)
 * “Receipt” with the contact information of people you liked (industry)
-
-***
