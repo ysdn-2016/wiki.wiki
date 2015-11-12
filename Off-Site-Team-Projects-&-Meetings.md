@@ -3,6 +3,7 @@
 Tasks due: [Sprint 2](https://github.com/ysdn-2016/ysdn-2016.github.io/milestones/Sprint%202)
 
 Meeting Agenda:
+- [ ] Video/Interview discussion
 - [ ] Check Sprint 2 tasks
 - [ ] Design Team/Experience Team wireframes & discussion
 - [ ] Backend update
