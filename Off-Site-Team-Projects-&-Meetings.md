@@ -1,6 +1,6 @@
 #### For Nov 11th:
 
-Tasks due: [Sprint 2](https://github.com/ysdn-2016/site/milestones/Sprint%202)
+Tasks due: [Sprint 2](https://github.com/ysdn-2016/ysdn-2016.github.io/milestones/Sprint%202)
 
 Meeting Agenda:
 - [ ] Check Sprint 2 tasks
