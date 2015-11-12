@@ -4,9 +4,17 @@ Tasks due: [Sprint 2](https://github.com/ysdn-2016/ysdn-2016.github.io/milestone
 
 Meeting Agenda:
 - [ ] Check Sprint 2 tasks
-- [ ] Sprint 2 presentations
+- [ ] Design Team/Experience Team wireframes & discussion
+- [ ] Backend update
 - [ ] Add tasks & assign for sprint 3
 - [ ] Discuss Nov 30th presentation
+
+Extras (if we have time): 
+- [ ] Discuss beginning style guide
+- [ ] Frontend discussion
+  - Frontend initial development should begin this week
+  - Tech discussion with backend team
+  - After changes, 1 of each wireframe should be built (this might be sprint 4)
 
 * Any tasks open from sprint 2 need a comment justifying why they need to be carried on to sprint 3. All other sprint 2 tasks should be closed.
 
