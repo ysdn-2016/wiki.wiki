@@ -8,7 +8,7 @@ Meeting Agenda:
 - [ ] Design Team/Experience Team wireframes & discussion
 - [ ] Backend update
 - [ ] Add tasks & assign for sprint 3
-- [ ] Discuss Nov 30th presentation
+- [ ] Discuss [Nov 30th presentation](https://github.com/ysdn-2016/ysdn-2016.github.io/issues/29)
 
 Extras (if we have time): 
 - [ ] Discuss beginning style guide
