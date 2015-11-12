@@ -5,7 +5,7 @@ Tasks due: [Sprint 2](https://github.com/ysdn-2016/ysdn-2016.github.io/milestone
 Meeting Agenda:
 - [ ] Video/Interview discussion
 - [ ] Check Sprint 2 tasks
-- [ ] Design Team/Experience Team wireframes & discussion
+- [ ] Design Team/Experience Team wireframes & discussion (Should this be done next week?)
 - [ ] Backend update
 - [ ] Add tasks & assign for sprint 3
 - [ ] Discuss [Nov 30th presentation](https://github.com/ysdn-2016/ysdn-2016.github.io/issues/29)
