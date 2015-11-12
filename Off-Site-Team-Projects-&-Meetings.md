@@ -1,3 +1,15 @@
+#### For Nov 11th:
+
+Tasks due: [Sprint 2](https://github.com/ysdn-2016/site/milestones/Sprint%202)
+
+Meeting Agenda:
+- [ ] Check Sprint 2 tasks
+- [ ] Sprint 2 presentations
+- [ ] Add tasks & assign for sprint 3
+- [ ] Discuss Nov 30th presentation
+
+* Any tasks open from sprint 2 need a comment justifying why they need to be carried on to sprint 3. All other sprint 2 tasks should be closed.
+
 #### For Oct 28th:
 
 Tasks due: [Sprint 1](https://github.com/ysdn-2016/site/milestones/Sprint%201)
