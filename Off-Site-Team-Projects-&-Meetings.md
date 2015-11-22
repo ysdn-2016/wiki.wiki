@@ -2,21 +2,28 @@
 
 Tasks due: [Coordinate design sketches](https://github.com/ysdn-2016/ysdn-2016.github.io/issues/39), [Sketches Round 2](https://github.com/ysdn-2016/ysdn-2016.github.io/issues/28)
 
+Meeting Agenda:
+- [ ] Wireframe overview
+- [ ] Wireframe discussion
+- [ ] Filter designs down to a single design
+- [ ] Evaluate design plan going forward (estimate tasks)
+- [ ] Content discussion (beyond content from students: articles, video, anything we need to fill the pages)
+
 #### For Nov 11th:
 
 Tasks due: [Sprint 2](https://github.com/ysdn-2016/ysdn-2016.github.io/milestones/Sprint%202)
 
 Meeting Agenda:
-- [ ] Video/Interview discussion
-- [ ] Check Sprint 2 tasks
+- [x] Video/Interview discussion
+- [x] Check Sprint 2 tasks
 - [ ] Design Team/Experience Team wireframes & discussion (Should this be done next week?)
-- [ ] Backend update
-- [ ] Add tasks & assign for sprint 3
+- [x] Backend update
+- [x] Add tasks & assign for sprint 3
 - [ ] Discuss [Nov 30th presentation](https://github.com/ysdn-2016/ysdn-2016.github.io/issues/29)
 
 Extras (if we have time): 
 - [ ] Discuss beginning style guide
-- [ ] Frontend discussion
+- [x] Frontend discussion
   - Frontend initial development should begin this week
   - Tech discussion with backend team
   - After changes, 1 of each wireframe should be built (this might be sprint 4)
@@ -28,10 +35,10 @@ Extras (if we have time):
 Tasks due: [Sprint 1](https://github.com/ysdn-2016/site/milestones/Sprint%201)
 
 Meeting Agenda:
-- [ ] Check Sprint 1 tasks
-- [ ] Sprint 1 presentations
-- [ ] Add tasks & assign for sprint 2
-- [ ] Team checkup and comments
+- [x] Check Sprint 1 tasks
+- [x] Sprint 1 presentations
+- [x] Add tasks & assign for sprint 2
+- [x] Team checkup and comments
 
 * Any tasks open from sprint 1 need a comment justifying why they need to be carried on to sprint 2. All other sprint 1 tasks should be closed.
 
