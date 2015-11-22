@@ -7,7 +7,8 @@ Meeting Agenda:
 - [ ] Wireframe discussion
 - [ ] Filter designs down to a single design
 - [ ] Evaluate design plan going forward (estimate tasks)
-- [ ] Content discussion (beyond content from students: articles, video, anything we need to fill the pages)
+- [ ] Content discussion 
+  - Beyond content from students: articles, video, anything we need to fill the pages
 
 #### For Nov 11th:
 
