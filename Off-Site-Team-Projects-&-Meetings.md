@@ -1,3 +1,7 @@
+#### For Nov 22nd:
+
+Tasks due: [Coordinate design sketches](https://github.com/ysdn-2016/ysdn-2016.github.io/issues/39), [Sketches Round 2](https://github.com/ysdn-2016/ysdn-2016.github.io/issues/28)
+
 #### For Nov 11th:
 
 Tasks due: [Sprint 2](https://github.com/ysdn-2016/ysdn-2016.github.io/milestones/Sprint%202)
