@@ -1,8 +1,11 @@
-**Theme:** The Intermission
+**Theme:** 
+
+The Intermission
 
 **Description/Statement:**
 
 **Project Brief:**
+
 Create at least 3 pieces related to "The Intermission" theme. The goal is to start creating a cohesive theme, and all understanding what each understands about that theme. We can also come up with some creative ideas for the site through this exercise.
 
 **Required pieces:**
