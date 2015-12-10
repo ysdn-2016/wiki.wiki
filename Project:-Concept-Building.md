@@ -8,7 +8,7 @@ The Intermission
 
 Create at least 3 pieces related to "The Intermission" theme. The goal is to start creating a cohesive theme, and all understanding what each understands about that theme. We can also come up with some creative ideas for the site through this exercise.
 
-**Suggeste Pieces:**
+**Suggested Pieces:**
 
 * One motion piece (processing, d3, after effects, etc.) Something with motion that conveys the theme. If you are not comfortable with motion then plan it out and present it (don't be lazy.)
 * One layout (designed, more than a wireframe), can be any section, so pick something that excites you. What do you envision the site will look like under The Intermission theme?
