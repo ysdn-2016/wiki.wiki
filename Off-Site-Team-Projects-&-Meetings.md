@@ -1,3 +1,14 @@
+#### January 6th:
+
+Meeting Agenda:
+- [ ] Discuss design progress
+- [ ] Assign roles for finishing up design for the 13th
+- [ ] Discuss video (what will we be doing with the videos recorded?)
+- [ ] Front end development
+  - Who will be coding
+  - Should we start this week?
+  - Frontend first pass due 1st of Feb for soft launch
+
 #### For Nov 22nd:
 
 Tasks due: [Coordinate design sketches](https://github.com/ysdn-2016/ysdn-2016.github.io/issues/39), [Sketches Round 2](https://github.com/ysdn-2016/ysdn-2016.github.io/issues/28)
